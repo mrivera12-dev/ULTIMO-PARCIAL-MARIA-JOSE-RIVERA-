@@ -1,0 +1,180 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover">  <link rel="stylesheet" href="css/style.css">
+</head><body>
+<title>MJ films</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Gelasio:wght@400;500;600&family=Pacifico&display=swap">
+
+
+<header class="bar">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="MJ films, ir al inicio"><img src="img/logo.webp" alt="MJ films" width="190" height="140"></a>
+    <nav aria-label="Principal">
+      <ul class="nav" id="nav">
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#portafolio">Portafolio</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <div class="bar-right">
+      <span class="count" id="count" aria-hidden="true">01</span>
+      <button class="burger" id="burger" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="inicio" class="slide" data-n="01" aria-label="Inicio">
+    <div class="wrap">
+      <div class="hero-copy">
+        <h1>Convierto ideas en experiencias que</h1>
+        <p class="script" aria-hidden="true">Conectan</p>
+        <p class="sr">conectan</p>
+        <p class="tag">Creación de contenido<br>Publicidad<br>Marketing digital</p>
+        <a class="btn" href="#portafolio">Ver Portafolio</a>
+      </div>
+      <div class="hero-photo" id="heroPhoto">
+        <img src="img/hero-frame.webp" alt="Retrato de María José con blusa fucsia, dentro de un marco de papel antiguo" width="815" height="1045">
+      </div>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="slide" data-n="02" aria-label="Sobre mí">
+    <div class="wrap">
+      <div class="about-copy">
+        <h2>¿QUIÉN SOY?</h2>
+        <p>Hola, soy María José.<br>Soy profesional en publicidad y marketing digital, apasionada por la creatividad, el diseño y la creación de estrategias que conecten las marcas con las personas.</p>
+      </div>
+      <div class="about-photo">
+        <img src="img/quien-soy.webp" alt="María José en cuclillas, con gafas de sol, camiseta negra y pantalón blanco" width="790" height="1040" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section id="portafolio" class="slide" data-n="03" aria-label="Portafolio">
+    <div class="wrap">
+      <div class="port-grid">
+        <h2 class="port-title">Proyectos que <span class="script">hablan</span> por sí solos</h2>
+
+        <button class="polaroid p1" type="button" data-i="0" aria-label="Ampliar: jabón artesanal, fotografía de producto">
+          <svg class="star star-a" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 4l13 29 31 3-24 21 8 31-28-17-28 17 8-31L6 36l31-3z"/></svg>
+          <img src="img/foto-jabon.webp" alt="Jabones artesanales sobre avena, romero y plumas de pampa" width="431" height="390" loading="lazy">
+          <span class="cap">Fotografía de producto</span>
+        </button>
+
+        <button class="polaroid p2" type="button" data-i="1" aria-label="Ampliar: detrás de cámaras">
+          <img src="img/foto-camara.webp" alt="Cámara Canon mostrando en pantalla la foto de una tabla con frutas y miel" width="476" height="450" loading="lazy">
+          <span class="cap">Detrás de cámaras</span>
+        </button>
+
+        <button class="polaroid p3" type="button" data-i="2" aria-label="Ampliar: fotografía publicitaria de bebidas">
+          <svg class="star star-b" viewBox="0 0 100 100" aria-hidden="true"><path fill="currentColor" d="M50 4l13 29 31 3-24 21 8 31-28-17-28 17 8-31L6 36l31-3z"/></svg>
+          <img src="img/foto-corona.webp" alt="Botellas de cerveza en un balde metálico con hielo sobre fondo amarillo" width="443" height="582" loading="lazy">
+          <span class="cap">Fotografía publicitaria</span>
+        </button>
+      </div>
+      <p class="port-hint">Toca una foto para verla más grande.</p>
+    </div>
+  </section>
+
+  <section id="habilidades" class="slide" data-n="04" aria-label="Habilidades">
+    <div class="wrap">
+      <div class="cards">
+        <button class="card c1" type="button" data-service="Publicidad">
+          <img src="img/ico-publicidad.webp" alt="" width="158" height="145" loading="lazy">
+          <h3>Publicidad</h3><p>Campañas y conceptos creativos que generan impacto</p><span class="more">Me interesa</span>
+        </button>
+        <button class="card c2" type="button" data-service="Marketing digital">
+          <img src="img/ico-marketing.webp" alt="" width="200" height="120" loading="lazy">
+          <h3>Marketing digital</h3><p>Estrategias para redes sociales, contenido y crecimiento de marca</p><span class="more">Me interesa</span>
+        </button>
+        <button class="card c3" type="button" data-service="Diseño">
+          <img src="img/ico-diseno.webp" alt="" width="180" height="168" loading="lazy">
+          <h3>Diseño</h3><p>Identidad visual, piezas publicitarias y contenido gráfico</p><span class="more">Me interesa</span>
+        </button>
+        <button class="card c4" type="button" data-service="Audiovisual">
+          <img src="img/ico-audiovisual.webp" alt="" width="146" height="140" loading="lazy">
+          <h3>Audiovisual</h3><p>Edición, producción y desarrollo de conceptos</p><span class="more">Me interesa</span>
+        </button>
+        <button class="card c5" type="button" data-service="Investigación">
+          <img src="img/ico-investigacion.webp" alt="" width="165" height="160" loading="lazy">
+          <h3>Investigación</h3><p>Análisis de consumidores, mercados y tendencias</p><span class="more">Me interesa</span>
+        </button>
+      </div>
+      <div class="skills-copy">
+        <h2>Lo que puedo <span class="script">hacer</span></h2>
+        <p>Combino creatividad y análisis para desarrollar estrategias que generen resultados</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="slide" data-n="05" aria-label="Contacto">
+    <div class="desk" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="contact-copy">
+        <h2>¿Tienes una idea?</h2>
+        <p class="script">Hagámosla realidad</p>
+
+        <ul class="info">
+          <li>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="12" width="34" height="24" rx="2"/><path d="M4 14l17 13 17-13"/><circle cx="38" cy="12" r="6" fill="#d4b89e"/><path d="M40.5 10.5a3 3 0 1 0 0 3v-5" stroke-width="2"/></svg>
+            <span class="email" id="email">mriveratamayo43@gmail.com</span>
+            <button class="copy" id="copyEmail" type="button">Copiar</button>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="3.5" aria-hidden="true"><rect x="6" y="6" width="36" height="36" rx="10"/><circle cx="24" cy="24" r="8.5"/><circle cx="34.5" cy="13.5" r="1.8" fill="currentColor" stroke="none"/></svg>
+            <a href="https://www.instagram.com/mariajo__t15" target="_blank" rel="noopener">@mariajo__t15</a>
+          </li>
+          <li>
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" aria-hidden="true"><path d="M24 4c-7 0-12 5-12 12 0 8 12 22 12 22s12-14 12-22c0-7-5-12-12-12z"/><circle cx="24" cy="16" r="4.5"/><path d="M16 36c-5 1-8 3-8 5 0 3 7 5 16 5s16-2 16-5c0-2-3-4-8-5"/></svg>
+            <span>Bucaramanga, Colombia</span>
+          </li>
+        </ul>
+
+        <button class="btn btn-hot" id="talk" type="button" aria-expanded="false" aria-controls="panel">Hablemos</button>
+
+        <div class="panel" id="panel" hidden>
+          <h3>Cuéntame tu idea</h3>
+          <p class="lead">Elige lo que necesitas y escribe un par de líneas. Armo el mensaje y lo envías por Instagram o por correo.</p>
+          <fieldset class="chips" id="chips">
+            <legend class="sr">Servicios que te interesan</legend>
+            <button class="chip" type="button" aria-pressed="false" data-service="Publicidad">Publicidad</button>
+            <button class="chip" type="button" aria-pressed="false" data-service="Marketing digital">Marketing digital</button>
+            <button class="chip" type="button" aria-pressed="false" data-service="Diseño">Diseño</button>
+            <button class="chip" type="button" aria-pressed="false" data-service="Audiovisual">Audiovisual</button>
+            <button class="chip" type="button" aria-pressed="false" data-service="Investigación">Investigación</button>
+          </fieldset>
+          <label class="field" for="name">Tu nombre
+            <input id="name" type="text" autocomplete="name" placeholder="Ej. Laura Gómez">
+          </label>
+          <label class="field" for="idea">Tu idea
+            <textarea id="idea" placeholder="Ej. Quiero lanzar mi marca de velas y necesito contenido para redes."></textarea>
+          </label>
+          <div class="actions">
+            <button class="btn" id="copyMsg" type="button">Copiar mensaje</button>
+            <a class="btn btn-line" id="mailLink" href="mailto:mriveratamayo43@gmail.com">Escribir por correo</a>
+            <a class="btn btn-line" href="https://www.instagram.com/mariajo__t15" target="_blank" rel="noopener">Abrir Instagram</a>
+          </div>
+          <p class="status" id="status" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">© 2026 MJ films · María José · Bucaramanga, Colombia</div></footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada" hidden>
+  <button class="x" id="lbClose" type="button" aria-label="Cerrar">×</button>
+  <button class="pv" id="lbPrev" type="button" aria-label="Foto anterior">‹</button>
+  <figure><img id="lbImg" alt="" src=""><figcaption id="lbCap"></figcaption></figure>
+  <button class="nx" id="lbNext" type="button" aria-label="Foto siguiente">›</button>
+</div>
+
+
+
+  <script src="js/script.js"></script>
+</body></html>
